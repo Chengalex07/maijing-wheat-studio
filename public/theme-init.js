@@ -1,0 +1,1 @@
+(()=>{const media=matchMedia('(prefers-color-scheme: dark)');let stored=null;try{stored=localStorage.getItem('wheat-theme')}catch{}document.documentElement.dataset.theme=stored==='light'||stored==='dark'?stored:media.matches?'dark':'light';})();

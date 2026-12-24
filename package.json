@@ -1,0 +1,13 @@
+{
+  "name": "maijing-wheat-studio",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "node scripts/verify.mjs",
+    "dev": "node scripts/preview.mjs"
+  }
+}
